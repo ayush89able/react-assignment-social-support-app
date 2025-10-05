@@ -1,0 +1,95 @@
+{
+  "title": "طلب الدعم الاجتماعي",
+  "buttonChangeLanguage": "التبديل إلى الإنجليزية",
+  "save": "حفظ",
+  "next": "التالي",
+  "back": "السابق",
+  "reset": "إعادة تعيين",
+  "submit": "إرسال",
+  "clear": "مسح",
+  "formSubmitted": "مُقَدَّم",
+  "helpMeWithThis": "ساعدني في هذا",
+  "formSubmitSuccess": "تم إرسال التفاصيل إلى API بنجاح!",
+  "formSubmitError": "بعض الأخطاء في إرسال البيانات إلى API",
+  "formSteps": {
+    "step1": {
+      "title": "المعلومات الشخصية",
+      "fields": {
+        "name": "اسم",
+        "dateOfBirth": "تاريخ الميلاد",
+        "email": "البريد الإلكتروني",
+        "phone": "رقم الهاتف",
+        "address": "عنوان المنزل",
+        "nationalId": "الهوية الوطنية",
+        "gender": "النوع",
+        "city": "المدينة",
+        "state": "الولاية",
+        "country": "البلد"
+      }
+    },
+    "step2": {
+      "title": "المعلومات العائلية والمالية",
+      "fields": {
+        "maritalStatus": {
+          "label": "الحالة الاجتماعية",
+          "options": {
+            "single": "أعزب",
+            "married": "متزوج",
+            "divorced": "مطلق",
+            "widowed": "أرمل"
+          }
+        },
+        "dependents": {
+          "label": "عدد المعالين"
+        },
+        "employmentStatus": {
+          "label": "حالة العمل",
+          "options": {
+            "employed": "موظف",
+            "unemployed": "عاطل عن العمل",
+            "selfEmployed": "عمل حر",
+            "student": "طالب",
+            "retired": "متقاعد"
+          }
+        },
+        "monthlyIncome": {
+          "label": "الدخل الشهري"
+        },
+        "housingStatus": {
+          "label": "حالة السكن",
+          "options": {
+            "own": "ملك",
+            "rent": "إيجار",
+            "livingWithFamily": "العيش مع العائلة",
+            "shelter": "في مأوى",
+            "homeless": "بلا مأوى"
+          }
+        }
+      }
+    },
+    "step3": {
+      "title": "وصف الحالات",
+      "fields": {
+        "currentFinancialSituation": "الوضع المالي الحالي",
+        "employmentCircumstances": "ظروف العمل",
+        "reasonForApplying": "سبب التقديم"
+      }
+    }
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "invalidEmail": "عنوان البريد الإلكتروني غير صالح",
+    "invalidPhone": "رقم الهاتف غير صالح",
+    "invalidDate": "تاريخ غير صالح",
+    "invalidNumber": "رقم غير صالح",
+    "nationalId15Digits": "يجب أن تكون الهوية الوطنية مكونة من 15 رقمًا",
+    "emptyRequestBody": "يرجى إدخال المطالبة والنقر فوق الزر ساعدني في هذاللحصول على اقتراح من open ai"
+  },
+  "suggestionPopup": {
+    "title": "اقتراح",
+    "suggestion": "إليك الاقتراح:",
+    "accept": "قبول",
+    "edit": "تعديل",
+    "discard": "تجاهل"
+  }
+}

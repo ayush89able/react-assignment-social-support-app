@@ -1,0 +1,41 @@
+.navbar {
+  background-color: #1f2937; /* dark navy */
+  color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.navbar-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.language-toggle {
+  background-color: #2563EB;
+  color: #ffffff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.language-toggle:hover {
+  background-color: #1D4ED8;
+}
+
+.language-toggle:focus {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Social Support Application",
+  "buttonChangeLanguage": "Switch to Arabic",
+  "save": "Save",
+  "next": "Next",
+  "back": "Back",
+  "reset": "Reset",
+  "submit": "Submit",
+  "clear": "Clear",
+  "formSubmitted": "Submitted",
+  "formSubmitSuccess": "Details submitted successfully to API",
+  "formSubmitError": "Some error in submitting data to API",
+  "helpMeWithThis": "Help Me With This",
+  "formSteps": {
+    "step1": {
+      "title": "Personal Information",
+      "fields": {
+        "name": "Name",
+        "dateOfBirth": "Date of Birth",
+        "email": "Email",
+        "phone": "Phone Number",
+        "address": "Home Address",
+        "nationalId": "National ID",
+        "gender": "Gender",
+        "city": "City",
+        "state": "State",
+        "country": "Country"
+      }
+    },
+    "step2": {
+      "title": "Family & Financial Info",
+      "fields": {
+        "maritalStatus": {
+          "label": "Marital Status",
+          "options": {
+            "single": "Single",
+            "married": "Married",
+            "divorced": "Divorced",
+            "widowed": "Widowed"
+          }
+        },
+        "dependents": {
+          "label": "Number of Dependents"
+        },
+        "employmentStatus": {
+          "label": "Employment Status",
+          "options": {
+            "employed": "Employed",
+            "unemployed": "Unemployed",
+            "selfEmployed": "Self-Employed",
+            "student": "Student",
+            "retired": "Retired"
+          }
+        },
+        "monthlyIncome": {
+          "label": "Monthly Income"
+        },
+        "housingStatus": {
+          "label": "Housing Status",
+          "options": {
+            "own": "Own",
+            "rent": "Rent",
+            "livingWithFamily": "Living with Family",
+            "shelter": "In a Shelter",
+            "homeless": "Homeless"
+          }
+        }
+      }
+    },
+    "step3": {
+      "title": "Situation Descriptions",
+      "fields": {
+        "currentFinancialSituation": "Current Financial Situation",
+        "employmentCircumstances": "Employment Circumstances",
+        "reasonForApplying": "Reason for Applying"
+      }
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "invalidPhone": "Please enter a valid phone number",
+    "invalidDate": "Please enter a valid date",
+    "invalidNumber": "Please enter a valid number",
+    "nationalId15Digits": "National ID must be exactly 15 digits",
+    "emptyRequestBody": "Please enter prompt and click on Help me with this button for suggestion from open ai"
+  },
+  "suggestionPopup": {
+    "title": "Here is the suggestion:",
+    "suggestion": "Suggestion",
+    "accept": "Accept",
+    "edit": "Edit",
+    "discard": "Discard"
+  }
+}
